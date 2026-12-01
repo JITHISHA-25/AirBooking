@@ -8,6 +8,7 @@ from urllib.parse import urlencode
 from urllib.request import urlopen
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
+import airportsdata
 from django.conf import settings
 from django.core.cache import cache
 from django.utils import timezone

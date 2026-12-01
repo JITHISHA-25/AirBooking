@@ -7,3 +7,4 @@ python-dotenv>=1.1,<2
 psycopg[binary]>=3.2,<4
 airportsdata
 tzdata
+gunicorn>=23,<24
