@@ -19,6 +19,12 @@ AirBooking is a flight booking application built with React, Django REST Framewo
 | `frontend/src/` | React routes, traveler and admin screens, API client and styles |
 | `docs/API.md` | Endpoint reference, request examples and response behavior |
 
+## Live Demo
+
+[Open AirBooking](https://airbooking-web.onrender.com)
+
+The backend uses Render’s free hosting, so the first request may take a little time.
+
 ## Run locally in VS Code on Windows
 
 Use Python 3.12 and Node.js 22.12+ or Node.js 24. Open the extracted `AirBooking` folder in VS Code. Run these commands in two PowerShell terminals from the project root.
